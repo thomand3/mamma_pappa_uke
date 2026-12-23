@@ -1,252 +1,109 @@
 <!doctype html>
-<html lang="no">
+<html lang="nb">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#111827" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Mamma/Pappauke" />
-  <link rel="manifest" href="manifest.json" />
-  <link rel="apple-touch-icon" href="icon-192.png" />
-  <title>Mamma-/pappauke</title>
-  <style>
-    :root {
-      --bg: #f4f6f8;
-      --card: #ffffff;
-      --text: #111827;
-      --muted: #6b7280;
-      --line: #d1d5db;
-      --header: #e5e7eb;
-      --section: #f3f4f6;
-      --button: #111827;
-      --buttonText: white;
-      --accent: #2563eb;
-    }
-    * { box-sizing: border-box; }
-    html, body {
-      margin: 0;
-      padding: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    }
-    body {
-      min-height: 100vh;
-      padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
-    }
-    .wrap {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 14px;
-    }
-    .top {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: rgba(244,246,248,.96);
-      backdrop-filter: blur(8px);
-      padding: 10px 0 12px;
-    }
-    h1 {
-      font-size: 24px;
-      line-height: 1.15;
-      margin: 0 0 12px;
-      letter-spacing: -0.02em;
-    }
-    .reset {
-      width: 100%;
-      min-height: 50px;
-      border: 0;
-      border-radius: 14px;
-      background: var(--button);
-      color: var(--buttonText);
-      font-size: 17px;
-      font-weight: 700;
-      cursor: pointer;
-      box-shadow: 0 2px 8px rgba(0,0,0,.10);
-    }
-    .reset:active { transform: scale(.99); }
-    .note {
-      margin: 8px 2px 14px;
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 1.35;
-    }
-    .card {
-      background: var(--card);
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 2px 10px rgba(0,0,0,.06);
-      border: 1px solid #e5e7eb;
-    }
-    .row, .head, .section {
-      display: grid;
-      grid-template-columns: 1fr 64px 64px;
-      align-items: center;
-    }
-    .head {
-      background: var(--header);
-      min-height: 46px;
-      font-weight: 800;
-      border-bottom: 1px solid var(--line);
-    }
-    .section {
-      background: var(--section);
-      min-height: 40px;
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: .04em;
-      border-bottom: 1px solid var(--line);
-    }
-    .row {
-      min-height: 56px;
-      border-bottom: 1px solid var(--line);
-    }
-    .row:last-child { border-bottom: 0; }
-    .item {
-      padding: 0 14px;
-      font-size: 17px;
-      font-weight: 500;
-    }
-    .col {
-      height: 100%;
-      min-height: 56px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-left: 1px solid var(--line);
-    }
-    .head .col, .section .col { min-height: inherit; }
-    .checkbox {
-      appearance: none;
-      -webkit-appearance: none;
-      width: 30px;
-      height: 30px;
-      border: 2px solid #6b7280;
-      border-radius: 8px;
-      background: #fff;
-      display: inline-grid;
-      place-content: center;
-      cursor: pointer;
-      margin: 0;
-    }
-    .checkbox:checked {
-      background: var(--accent);
-      border-color: var(--accent);
-    }
-    .checkbox:checked::after {
-      content: "✓";
-      color: #fff;
-      font-size: 22px;
-      line-height: 1;
-      font-weight: 900;
-      transform: translateY(-1px);
-    }
-    .disabled {
-      color: #c4c7cc;
-      font-size: 20px;
-      user-select: none;
-    }
-    .footer {
-      color: var(--muted);
-      font-size: 12px;
-      text-align: center;
-      padding: 14px 6px 28px;
-    }
-    @media (max-width: 430px) {
-      .wrap { padding: 10px; }
-      h1 { font-size: 22px; }
-      .row, .head, .section { grid-template-columns: 1fr 58px 58px; }
-      .item { font-size: 16px; padding-left: 12px; }
-      .checkbox { width: 31px; height: 31px; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f3ef">
+<title>Ukeklar</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" href="./ukeklar-192.png">
+<link rel="apple-touch-icon" href="./ukeklar-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ukeklar">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<style>
+:root{--bg:#f5f3ef;--paper:#fff;--ink:#2e3439;--muted:#60696f;--line:#e0e1de;--accent:#456477;--accent-bg:#e7eef1;--track:#dee5e8;--radius:6px;--col:59px;--row:44px}*{box-sizing:border-box}html{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}body{margin:0;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}button,input{font:inherit}button{cursor:pointer}button,input{touch-action:manipulation}button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}[hidden]{display:none!important}
+.app{max-width:600px;margin:0 auto;padding:26px 16px 28px}.app-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin:2px 0 18px}.eyebrow{font-size:12px;font-weight:600;color:var(--muted);margin-bottom:6px}h1{font-size:clamp(22px,5vw,28px);font-weight:700;letter-spacing:-.8px;line-height:1.12;margin:0}.action{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;border:1px solid var(--line);border-radius:5px;padding:9px 13px;background:var(--paper);color:var(--ink);font-size:13px;font-weight:600;white-space:nowrap}.action svg{width:16px;height:16px;flex:none}.action:hover{border-color:#aab5b9}.primary{background:var(--accent);color:white;border-color:var(--accent)}.primary:hover{background:#36556a}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:13px}.toolbar .action{flex:0 0 auto}
+.summary{display:grid;grid-template-columns:1fr 1fr;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:14px}.summary-item{padding:13px;min-width:0}.summary-item+.summary-item{border-left:1px solid var(--line)}.summary-top{display:flex;justify-content:space-between;align-items:center;gap:4px}.initial{font-size:15px;font-weight:700}.count{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}.bar{height:4px;background:var(--track);border-radius:5px;margin-top:10px;overflow:hidden}.fill{height:100%;width:0;background:var(--accent);border-radius:5px;transition:width .16s}
+.columns,.row{display:grid;grid-template-columns:minmax(0,1fr) var(--col) var(--col);align-items:center}.columns{position:sticky;top:env(safe-area-inset-top);z-index:3;background:var(--paper);border:1px solid var(--line);border-radius:6px 6px 0 0;padding:11px 0;font-size:13px;font-weight:650;color:var(--muted)}.columns span:first-child{padding-left:13px}.person{text-align:center;color:var(--ink);font-weight:700}.group h2{font-size:11px;line-height:1.3;letter-spacing:.7px;background:#e9e9e5;padding:10px 12px;border:1px solid var(--line);border-top:0;color:#4c565b;margin:0;font-weight:700}.rows{background:var(--paper);border:1px solid var(--line);border-top:0;overflow:hidden}.group:last-child .rows{border-radius:0 0 6px 6px}.row{min-height:var(--row)}.row+.row{border-top:1px solid var(--line)}.item{padding:8px 5px 8px 13px;font-size:14px;line-height:1.35;font-weight:500;overflow-wrap:anywhere}.cell{min-height:var(--row);display:flex;justify-content:center;align-items:center;cursor:pointer;border-left:1px solid var(--line)}.cell input,.applies input{appearance:none;display:grid;place-content:center;margin:0;width:23px;height:23px;border:1.5px solid #a4afb3;border-radius:4px;background:var(--paper);cursor:pointer}.cell input:checked,.applies input:checked{background:var(--accent);border-color:var(--accent)}.cell input:checked:after,.applies input:checked:after{content:"";display:block;width:10px;height:6px;border-left:2px solid white;border-bottom:2px solid white;transform:rotate(-45deg) translateY(-1px)}.na{font-size:16px;color:#8a837a;cursor:default}.empty{font-size:13px;color:var(--muted);padding:14px}.foot{color:var(--muted);font-size:12px;line-height:1.5;margin:16px 3px 4px}
+.edit-toolbar{position:sticky;top:env(safe-area-inset-top);z-index:6;background:var(--bg);padding:8px 0 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}.edit-title{font-size:17px;font-weight:700}.edit-actions{display:flex;gap:6px}.hint{font-size:13px;color:var(--muted);margin:0 2px 16px;line-height:1.5}.edit-columns,.edit-row{display:grid;grid-template-columns:minmax(0,1fr) 39px 39px 42px;align-items:center;gap:3px}.edit-columns{font-size:12px;font-weight:650;color:var(--muted);padding:0 7px 8px}.edit-columns span:first-child{padding-left:8px}.edit-group{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--paper);margin-bottom:12px}.edit-group-head{display:flex;align-items:center;justify-content:space-between;background:#e9e9e5;border-bottom:1px solid var(--line);padding:9px 10px;gap:8px}.edit-group-head h2{font-size:11px;letter-spacing:.7px;color:#4c565b;margin:0}.add{background:none;border:0;color:var(--accent);font-size:13px;font-weight:700;padding:8px 3px;min-height:34px}.edit-row{padding:3px 7px;min-height:50px;border-bottom:1px solid var(--line)}.edit-row:last-child{border-bottom:0}.name-input{min-width:0;width:100%;font-size:16px;min-height:40px;padding:8px;border:1px solid var(--line);border-radius:4px;color:var(--ink);background:#fafaf8}.name-input:focus{background:white;border-color:var(--accent)}.name-input[aria-invalid=true]{border-color:#ad443d}.applies{display:flex;align-items:center;justify-content:center;min-height:44px;cursor:pointer}.applies input{width:20px;height:20px}.delete{width:42px;height:44px;display:grid;place-items:center;background:transparent;border:0;color:#94615d;border-radius:4px}.delete:hover{background:#f6ebe9}.delete svg{width:18px;height:18px}.error{font-size:13px;color:#9e3933;line-height:1.4;margin:0 0 10px}.status{font-size:12px;color:var(--muted);min-height:16px;margin:8px 3px 0}.preview-note{font-size:11px;text-align:center;color:var(--muted);margin:20px 0 0}
+@media(min-width:700px){.app{padding:34px 22px 32px;--row:42px;--col:70px}.item{font-size:15px}.edit-columns,.edit-row{grid-template-columns:minmax(0,1fr) 48px 48px 46px}}
+@media(max-width:365px){.app{padding:18px 10px 24px;--col:51px}.action{padding:8px 10px}.edit-columns,.edit-row{grid-template-columns:minmax(0,1fr) 33px 33px 38px;gap:1px}.delete{width:38px}.count{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.app-head{align-items:center;justify-content:flex-start;gap:13px}.brand-logo{width:54px;height:54px;flex:0 0 54px;border-radius:20%;background-color:#456477;background-image:url('./ukeklar-192.png');background-size:100% 100%;background-position:center;background-repeat:no-repeat}.branding h1{font-size:29px;letter-spacing:-1.1px;line-height:1.1}.branding .eyebrow{margin:4px 0 0;font-size:12px;font-weight:500}@media(max-width:365px){.brand-logo{width:48px;height:48px;flex-basis:48px}.branding h1{font-size:26px}}
+</style>
 </head>
 <body>
-  <main class="wrap">
-    <div class="top">
-      <h1>Sjekkliste mamma-/pappauke</h1>
-      <button class="reset" id="resetBtn">Ny uke/Nullstill</button>
-      <div class="note">Kryssene lagres automatisk på denne telefonen. Ting som ikke står på listen, er den andres ansvar å etterlyse.</div>
-    </div>
-
-    <div class="card" id="list">
-      <div class="head">
-        <div class="item">Pakkeliste</div>
-        <div class="col">T</div>
-        <div class="col">A</div>
-      </div>
-
-      <div class="section"><div class="item">BASIS</div><div class="col"></div><div class="col"></div></div>
-      <div class="row" data-id="stromper"><div class="item">Strømper</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="truser"><div class="item">Truser</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="tskjorter"><div class="item">T-skjorter</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="gensere"><div class="item">Gensere</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="bukser"><div class="item">Bukser/shorts</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="jakke"><div class="item">Jakke</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="gymtoy"><div class="item">Gymtøy</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="gymsko"><div class="item">Gymsko</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="ekstrasko"><div class="item">Ekstra sko</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="pysj"><div class="item">Pysj / nattøy</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-
-      <div class="section"><div class="item">TEKNIKK / ANNET</div><div class="col"></div><div class="col"></div></div>
-      <div class="row" data-id="telefonlader"><div class="item">Telefonlader</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="ellader"><div class="item">El-lader</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="chromebook"><div class="item">Chromebook</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="chromebooklader"><div class="item">Chromebook-lader</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="pute"><div class="item">Pute</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><span class="disabled">—</span></div></div>
-
-      <div class="section"><div class="item">SOMMERTID</div><div class="col"></div><div class="col"></div></div>
-      <div class="row" data-id="badeshorts"><div class="item">Badeshorts</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-
-      <div class="section"><div class="item">VINTERTID</div><div class="col"></div><div class="col"></div></div>
-      <div class="row" data-id="stillongs"><div class="item">Stillongs</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="votter"><div class="item">Votter</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="lue"><div class="item">Lue</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="hals"><div class="item">Hals</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-
-      <div class="section"><div class="item">ETTER BEHOV</div><div class="col"></div><div class="col"></div></div>
-      <div class="row" data-id="regntoy"><div class="item">Regntøy</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-      <div class="row" data-id="stovler"><div class="item">Støvler</div><div class="col"><input class="checkbox" type="checkbox" data-person="T"></div><div class="col"><input class="checkbox" type="checkbox" data-person="A"></div></div>
-    </div>
-    <div class="footer">Mamma-/pappauke</div>
-  </main>
-
-  <script>
-    const STORAGE_KEY = "mammaPappaukeChecklist_v1";
-    const checks = [...document.querySelectorAll('.checkbox')];
-
-    function keyFor(cb) {
-      const row = cb.closest('.row');
-      return `${row.dataset.id}_${cb.dataset.person}`;
-    }
-
-    function loadState() {
-      const state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
-      checks.forEach(cb => cb.checked = !!state[keyFor(cb)]);
-    }
-
-    function saveState() {
-      const state = {};
-      checks.forEach(cb => state[keyFor(cb)] = cb.checked);
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-    }
-
-    checks.forEach(cb => cb.addEventListener('change', saveState));
-
-    document.getElementById('resetBtn').addEventListener('click', () => {
-      if (confirm('Nullstille alle kryss for ny uke?')) {
-        checks.forEach(cb => cb.checked = false);
-        saveState();
-      }
-    });
-
-    loadState();
-
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js'));
-    }
-  </script>
-</body>
-</html>
+<main class="app">
+<header class="app-head"><div class="brand-logo" aria-hidden="true"></div><div class="branding"><h1>Ukeklar</h1><div class="eyebrow">Pakkeliste for ukebytte</div></div></header>
+<section id="normal">
+<div class="toolbar">
+<button class="action" id="reset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2.7 6.5M3 4v7h7"/></svg>Ny uke</button>
+<button class="action" id="edit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 6.5l4 4M4 20l4.5-1 12-12a2.8 2.8 0 0 0-4-4l-12 12L4 20z"/></svg>Rediger liste</button>
+</div>
+<div class="summary" id="summary"></div>
+<div class="columns"><span>Utstyr</span><span class="person">T</span><span class="person">A</span></div>
+<div id="groups"></div>
+<p class="foot">Ting som ikke står på listen, er den andres ansvar å etterlyse.</p>
+</section>
+<section id="editor" hidden>
+<div class="edit-toolbar"><span class="edit-title">Rediger liste</span><div class="edit-actions"><button class="action" id="cancel">Avbryt</button><button class="action primary" id="save">Lagre</button></div></div>
+<p class="hint">Endre navn, velg hvem utstyret gjelder, legg til eller fjern linjer. Endringene lagres først når du trykker Lagre.</p>
+<div id="error" class="error" role="alert" hidden></div>
+<div class="edit-columns"><span>Utstyr</span><span class="person">T</span><span class="person">A</span><span></span></div>
+<div id="edit-groups"></div>
+</section>
+<p id="status" class="status" role="status"></p>
+<p class="preview-note">Pakkelisten og kryssene lagres på denne enheten.</p>
+</main>
+<script>
+const DEFAULT_GROUPS=[{"title":"BASIS","items":[{"id":"stromper","name":"Strømper","people":["T","A"]},{"id":"truser","name":"Truser","people":["T","A"]},{"id":"tskjorter","name":"T-skjorter","people":["T","A"]},{"id":"gensere","name":"Gensere","people":["T","A"]},{"id":"bukser","name":"Bukser/shorts","people":["T","A"]},{"id":"jakke","name":"Jakke","people":["T","A"]},{"id":"gymtoy","name":"Gymtøy","people":["T","A"]},{"id":"gymsko","name":"Gymsko","people":["T","A"]},{"id":"ekstrasko","name":"Ekstra sko","people":["T","A"]},{"id":"pysj","name":"Pysj / nattøy","people":["T","A"]}]},{"title":"TEKNIKK / ANNET","items":[{"id":"telefonlader","name":"Telefonlader","people":["T","A"]},{"id":"ellader","name":"El-lader","people":["T","A"]},{"id":"chromebook","name":"Chromebook","people":["T","A"]},{"id":"chromebooklader","name":"Chromebook-lader","people":["T","A"]},{"id":"pute","name":"Pute","people":["T"]}]},{"title":"SOMMERTID","items":[{"id":"badeshorts","name":"Badeshorts","people":["T","A"]}]},{"title":"VINTERTID","items":[{"id":"stillongs","name":"Stillongs","people":["T","A"]},{"id":"votter","name":"Votter","people":["T","A"]},{"id":"lue","name":"Lue","people":["T","A"]},{"id":"hals","name":"Hals","people":["T","A"]}]},{"title":"ETTER BEHOV","items":[{"id":"regntoy","name":"Regntøy","people":["T","A"]},{"id":"stovler","name":"Støvler","people":["T","A"]}]}];
+const STORAGE_KEY='ukeklarChecklist_v2';
+const LEGACY_KEY='mammaPappaukeChecklist_v1';
+const people=['T','A'];
+const copy=value=>JSON.parse(JSON.stringify(value));
+let groups=copy(DEFAULT_GROUPS), checks={}, draft=null, storageOK=true, serial=0;
+const $=id=>document.getElementById(id);
+const escapeHTML=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function normalizeChecks(list,old){const next={};for(const group of list)for(const item of group.items)for(const person of item.people){const k=item.id+'_'+person;next[k]=old[k]===true;}return next;}
+function restore(){
+ try{
+  const raw=localStorage.getItem(STORAGE_KEY);
+  if(!raw){
+   const previous=localStorage.getItem(LEGACY_KEY);
+   if(previous){try{const old=JSON.parse(previous);if(old&&typeof old==='object'&&!Array.isArray(old))checks=old}catch(e){}}
+  }
+  if(raw){const saved=JSON.parse(raw);if(Array.isArray(saved.groups)&&saved.groups.length===DEFAULT_GROUPS.length&&saved.groups.every((g,i)=>g.title===DEFAULT_GROUPS[i].title&&Array.isArray(g.items)&&g.items.every(it=>typeof it.id==='string'&&typeof it.name==='string'&&Array.isArray(it.people)&&it.people.length&&it.people.every(p=>people.includes(p))))){groups=saved.groups;checks=saved.checks||{};}}
+ }catch(e){storageOK=false}
+ checks=normalizeChecks(groups,checks);
+}
+function persist(){
+ try{localStorage.setItem(STORAGE_KEY,JSON.stringify({groups,checks}));storageOK=true;return true}
+ catch(e){storageOK=false;return false}
+}
+function message(txt){$('status').textContent=txt+(storageOK?'':' Lagring i nettleseren er utilgjengelig.');}
+function renderSummary(){
+ $('summary').innerHTML=people.map(p=>{const items=groups.flatMap(g=>g.items).filter(it=>it.people.includes(p));const n=items.filter(it=>checks[it.id+'_'+p]).length;return '<div class="summary-item"><div class="summary-top"><span class="initial">'+p+'</span><span class="count">'+n+' / '+items.length+' avkrysset</span></div><div class="bar" role="progressbar" aria-label="Avkrysset for '+p+'" aria-valuemin="0" aria-valuemax="'+items.length+'" aria-valuenow="'+n+'"><div class="fill" style="width:'+(items.length?n/items.length*100:0)+'%"></div></div></div>'}).join('');
+}
+function renderNormal(){
+ $('groups').innerHTML=groups.map(g=>'<section class="group"><h2>'+escapeHTML(g.title)+'</h2><div class="rows">'+(g.items.length?g.items.map(it=>'<div class="row"><div class="item">'+escapeHTML(it.name)+'</div>'+people.map(p=>it.people.includes(p)?'<label class="cell"><input type="checkbox" data-key="'+escapeHTML(it.id+'_'+p)+'" aria-label="'+escapeHTML(it.name+' – '+p)+'" '+(checks[it.id+'_'+p]?'checked':'')+'></label>':'<span class="cell na" aria-label="Ikke aktuelt">—</span>').join('')+'</div>').join(''):'<div class="empty">Ingen linjer</div>')+'</div></section>').join('');
+ renderSummary();
+}
+$('groups').addEventListener('change',e=>{const cb=e.target;if(!cb.matches('input[data-key]'))return;checks[cb.dataset.key]=cb.checked;persist();renderSummary();message('')});
+const trash='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6m4-6v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>';
+function renderEditor(focusId){
+ $('edit-groups').innerHTML=draft.map((g,gi)=>'<section class="edit-group"><header class="edit-group-head"><h2>'+escapeHTML(g.title)+'</h2><button class="add" data-add="'+gi+'">+ Legg til</button></header>'+g.items.map(it=>'<div class="edit-row" data-id="'+escapeHTML(it.id)+'"><input class="name-input" type="text" maxlength="100" placeholder="Navn på utstyr" aria-label="Navn på utstyr" value="'+escapeHTML(it.name)+'">'+people.map(p=>'<label class="applies"><input type="checkbox" data-person="'+p+'" aria-label="'+escapeHTML('Gjelder '+p+' – '+(it.name||'ny linje'))+'" '+(it.people.includes(p)?'checked':'')+'></label>').join('')+'<button class="delete" aria-label="'+escapeHTML('Fjern '+(it.name||'ny linje'))+'" title="Fjern linje">'+trash+'</button></div>').join('')+'</section>').join('');
+ if(focusId){const row=[...$('edit-groups').querySelectorAll('[data-id]')].find(el=>el.dataset.id===focusId);if(row){row.querySelector('.name-input').focus();row.scrollIntoView({block:'nearest'});}}
+}
+function findDraft(id){for(const group of draft||[]){const item=group.items.find(it=>it.id===id);if(item)return {group,item}}return null}
+function clearError(){$('error').hidden=true;$('error').textContent='';}
+function enterEdit(){draft=copy(groups);$('normal').hidden=true;$('editor').hidden=false;clearError();renderEditor();message('');window.scrollTo(0,0)}
+function leaveEdit(){draft=null;$('editor').hidden=true;$('normal').hidden=false;clearError();window.scrollTo(0,0);$('edit').focus({preventScroll:true})}
+function addLine(gi){let id;do{id='custom_'+Date.now().toString(36)+'_'+(++serial).toString(36)}while(findDraft(id));draft[gi].items.push({id,name:'',people:['T','A']});return id}
+$('edit-groups').addEventListener('input',e=>{if(!e.target.matches('.name-input'))return;const found=findDraft(e.target.closest('[data-id]').dataset.id);if(found){found.item.name=e.target.value;e.target.removeAttribute('aria-invalid');const row=e.target.closest('[data-id]');row.querySelector('.delete').setAttribute('aria-label','Fjern '+(found.item.name||'ny linje'));for(const cb of row.querySelectorAll('[data-person]'))cb.setAttribute('aria-label','Gjelder '+cb.dataset.person+' – '+(found.item.name||'ny linje'));clearError()}});
+$('edit-groups').addEventListener('change',e=>{if(!e.target.matches('[data-person]'))return;const found=findDraft(e.target.closest('[data-id]').dataset.id);if(found){const p=e.target.dataset.person;found.item.people=people.filter(person=>person===p?e.target.checked:found.item.people.includes(person));clearError()}});
+$('edit-groups').addEventListener('click',e=>{const add=e.target.closest('[data-add]');if(add){const id=addLine(Number(add.dataset.add));clearError();renderEditor(id);return}const del=e.target.closest('.delete');if(del){const found=findDraft(del.closest('[data-id]').dataset.id);if(found){found.group.items=found.group.items.filter(it=>it.id!==found.item.id);clearError();renderEditor()}}});
+function validateDraft(){for(const g of draft)for(const it of g.items){if(!it.name.trim())return {id:it.id,field:'name',text:'Skriv inn et navn på alle linjer, eller fjern den tomme linjen.'};if(!it.people.length)return {id:it.id,field:'person',text:'Velg T, A eller begge for «'+it.name.trim()+'».'}}return null}
+function commitDraft(){const problem=validateDraft();if(problem)return problem;const next=copy(draft);for(const g of next)for(const it of g.items)it.name=it.name.trim();checks=normalizeChecks(next,checks);groups=next;return null}
+$('edit').addEventListener('click',enterEdit);
+$('cancel').addEventListener('click',()=>{if(JSON.stringify(draft)===JSON.stringify(groups)||confirm('Forkaste endringene i listen?')){leaveEdit();message('Ingen endringer lagret.')}});
+$('save').addEventListener('click',()=>{const problem=commitDraft();if(problem){$('error').textContent=problem.text;$('error').hidden=false;const row=[...$('edit-groups').querySelectorAll('[data-id]')].find(el=>el.dataset.id===problem.id);const field=row.querySelector(problem.field==='name'?'.name-input':'[data-person]');field.setAttribute('aria-invalid','true');field.focus();return}persist();renderNormal();leaveEdit();message(storageOK?'Listen er lagret.':'Listen er oppdatert for denne økten.')});
+$('reset').addEventListener('click',()=>{if(confirm('Nullstille alle avkrysninger for ny uke? Selve pakkelisten beholdes.')){checks=normalizeChecks(groups,{});persist();renderNormal();message('Kryssene er nullstilt.')}});
+restore();
+if(storageOK)persist();
+renderNormal();
+if(!storageOK)message('');
+if('serviceWorker' in navigator){
+ window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{}));
+}
+</script></body></html>
