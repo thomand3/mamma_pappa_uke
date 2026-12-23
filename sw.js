@@ -1,5 +1,5 @@
-const CACHE = 'ukeklar-v2';
-const ASSETS = ['./','./index.html','./manifest.json','./ukeklar-192.png','./ukeklar-512.png'];
+const CACHE = 'ukeklar-v3';
+const ASSETS = ['./','./index.html','./manifest.json','./ukeklar-sync.js','./ukeklar-192.png','./ukeklar-512.png'];
 const scope = new URL(self.registration.scope);
 const assetURLs = new Set(ASSETS.map(path=>new URL(path,scope).href));
 
@@ -46,3 +46,4 @@ self.addEventListener('fetch', event => {
     })());
   }
 });
+
